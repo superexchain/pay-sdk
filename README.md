@@ -2,7 +2,7 @@
 
 Multi-language SDK for the Novax Pay API. Supports Java, Python, Go, Rust, and C#.
 
-All SDKsq share the same design: a single client entry point, request objects per endpoint, and a unified `ReturnResult<T>` response envelope.
+All SDKs share the same design: a single client entry point, request objects per endpoint, and a unified `ReturnResult<T>` response envelope.
 
 ## Languages
 
